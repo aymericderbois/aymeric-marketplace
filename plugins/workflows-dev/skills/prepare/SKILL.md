@@ -1,6 +1,6 @@
 ---
 name: prepare
-description: Importe un ticket Jira IPT2 et ses pièces jointes dans le suivi local avant de préciser les demandes avec brainstorm.
+description: Importe un ticket Jira et ses pièces jointes dans le suivi local du projet.
 ---
 
 # Préparer le ticket
@@ -11,8 +11,8 @@ utilise la structure `.task/` par défaut. Si le projet indique d'autres emplace
 Ce skill nécessite le serveur MCP `jira-mcp`. Si le serveur est indisponible ou que le ticket ne peut pas être lu,
 signale la cause et arrête-toi avant de créer `ticket.md`.
 
-1. Prends la clé `IPT2-XXXX` passée en paramètre au skill ou, à défaut, dans le nom de la branche courante. Sans clé Jira,
-   arrête-toi et demande-la.
+1. Utilise la clé Jira donnée en paramètre, par exemple `PROJ-123`. À défaut, cherche-la dans le nom de la branche
+   courante. Si tu ne trouves aucune clé, demande-la à l’utilisateur.
 2. Récupère le ticket avec `mcp__jira-mcp__get_issue`. Range les pièces jointes utiles dans `.task/<KEY>/assets/`
    avec `mcp__jira-mcp__get_attachment`. Signale celles que tu ne peux pas lire.
 3. Écris `.task/<KEY>/ticket.md` avec ces éléments.

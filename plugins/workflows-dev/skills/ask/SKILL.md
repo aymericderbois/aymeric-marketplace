@@ -51,8 +51,7 @@ n'est pas configuré, ajoute la recommandation `setup` prévue ci-dessous.
    section ne le désigne, l'emplacement des tickets est inconnu. Saute alors les étapes 2 à 4 et réponds seulement
    par les sections suivantes, chacune avec sa commande exacte et sa session.
    - Sous « Action recommandée », donne `setup` et sa raison.
-   - Pour une clé `IPT2-<nombre>`, ajoute « Ensuite » avec `prepare <clé>`. Pour une autre clé de forme Jira,
-     indique que `prepare` attend une clé IPT2. Pour une demande en texte, donne `brainstorm <texte>`.
+   - Pour une clé Jira, ajoute « Ensuite » avec `prepare <clé>`. Pour une demande en texte, donne `brainstorm <texte>`.
      Une question sur un skill reçoit sa réponse avant « Action recommandée », sans section « Ensuite ».
 2. Lis les tickets aux emplacements donnés par le fichier de suivi. Si un ticket est désigné, lis seulement
    ce ticket. Sans paramètre ou pour une demande en texte, lis tous les tickets du projet. Pour chaque demande, relève :
@@ -76,7 +75,7 @@ Sans paramètre, passe à la section 3. Sinon, retiens la première forme du tab
 |---|---|---|
 | Ticket existant | Paramètre sans espace qui est le nom d'un dossier de ticket. | Sections 3 et 4, limitées à ce ticket et à son journal. |
 | Question sur un skill | Question sur un skill ou sur le parcours, ou nom de skill seul, comme `dev`. | La réponse seule, tirée du `SKILL.md` du skill concerné. Pour un skill extérieur au parcours de développement, à l’exception de `journal`, dis qu'aucun de ces skills ne correspond. |
-| Clé de forme Jira | Paramètre sans espace, fait de majuscules éventuellement suivies de chiffres, puis d'un tiret et de chiffres, comme `PROJ-123` ou `IPT2-1234`. | `prepare <clé>` pour une clé `IPT2-<nombre>`. Pour une autre clé Jira, indique que `prepare` attend une clé IPT2. |
+| Clé Jira | Clé du projet suivie d’un tiret et du numéro du ticket, comme `PROJ-123`. | `prepare <clé>` |
 | Clé introuvable | Tout autre paramètre sans espace. | Une phrase qui annonce que le ticket est introuvable, puis les clés des tickets existants. |
 | Demande en texte | Tout autre paramètre, y compris un travail qui nomme un skill, comme « réécrire dev ». | Voir ci-dessous. |
 
