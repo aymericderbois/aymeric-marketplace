@@ -1,0 +1,8 @@
+{
+  "name": "gitlab",
+  "description": "Diagnostic des pipelines GitLab, de leurs jobs et des rapports de tests.",
+  "version": "0.1.0",
+  "author": {
+    "name": "aymericderbois"
+  }
+}

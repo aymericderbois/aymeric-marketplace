@@ -15,7 +15,11 @@
     {
       "name": "git",
       "source": "./plugins/git"
+    },
+    {
+      "name": "gitlab",
+      "source": "./plugins/gitlab"
     }
   ],
-  "description": "Conventions de rédaction, suivi du développement et outils Git."
+  "description": "Conventions de rédaction, suivi du développement, Git et GitLab."
 }
