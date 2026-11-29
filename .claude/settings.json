@@ -1,0 +1,15 @@
+{
+  "enabledPlugins": {
+    "workflows-dev@aymeric-marketplace": true,
+    "git@aymeric-marketplace": true,
+    "conventions@aymeric-marketplace": true
+  },
+  "extraKnownMarketplaces": {
+    "aymeric-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "aymericderbois/aymeric-marketplace"
+      }
+    }
+  }
+}
