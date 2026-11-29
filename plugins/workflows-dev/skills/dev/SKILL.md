@@ -65,7 +65,7 @@ texte et rapporte les résultats dans la conversation.
   ou le parcours et le résultat attendu. Laisse le critère ouvert et poursuis les tâches indépendantes.
 - Si une découverte exige une décision nouvelle qui change le résultat, expose le choix et ses conséquences
   avant de poursuivre le travail qui en dépend. À la reprise, intègre la réponse ou le résultat du contrôle
-  manuel et poursuis les travaux restants. Le développeur garde la main sur `git add`, `git commit` et `git push`.
+  manuel et poursuis les travaux restants. Par défaut, le développeur garde la main sur les opérations Git.
 
 ## Faire relire la demande et rendre compte
 
@@ -78,7 +78,13 @@ Corrige les écarts établis avec la spécification ou une règle applicable et 
 Applique les décisions déjà prises aux avis de revue. Si un retour révèle une conséquence nouvelle exigeant un
 arbitrage, explique au développeur l’effet du choix avant d’engager la correction qui en dépend.
 
-Relis le diff final et mets à jour le plan avec le résultat de la revue et des contrôles. Rends compte une fois
-pour la demande entière. Commence par les vérifications restant au développeur avec leur raison, leur parcours
-et le résultat attendu. Indique les changements réalisés, les tests et leurs résultats, les corrections de revue,
-les échecs préexistants constatés et les travaux encore bloqués.
+Relis le diff final et mets à jour le plan avec le résultat de la revue et des contrôles.
+
+Si l’utilisateur te délègue explicitement les commits locaux de la mission, cherche parmi les skills utilisables
+dans la session celui dont la description couvre la création de commits. Suis ses consignes pour les changements
+vérifiés et relus de la mission. À défaut, applique les conventions de commit du dépôt. Un push exige une demande
+distincte.
+
+Rends compte une fois pour la demande entière. Commence par les vérifications restant au développeur avec leur raison,
+leur parcours et le résultat attendu. Indique les changements réalisés, les tests et leurs résultats, les corrections
+de revue, les échecs préexistants constatés et les travaux encore bloqués.
