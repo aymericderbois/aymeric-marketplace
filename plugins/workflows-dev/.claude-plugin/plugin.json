@@ -1,0 +1,8 @@
+{
+  "name": "workflows-dev",
+  "description": "Préparation, spécification, développement et revue des demandes.",
+  "version": "0.1.0",
+  "author": {
+    "name": "aymericderbois"
+  }
+}

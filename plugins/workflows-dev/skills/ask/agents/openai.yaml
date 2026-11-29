@@ -1,0 +1,5 @@
+# Codex ne lit pas disable-model-invocation dans SKILL.md. Sans cette politique, l'agent
+# pourrait lancer $ask tout seul et se mettre à analyser le projet alors qu'on ne lui a
+# rien demandé. On force donc un appel explicite à $ask.
+policy:
+  allow_implicit_invocation: false

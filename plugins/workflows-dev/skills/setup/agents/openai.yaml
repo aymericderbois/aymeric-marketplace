@@ -1,0 +1,5 @@
+# Codex ne lit pas disable-model-invocation dans SKILL.md. Sans cette politique, l'agent
+# pourrait lancer $setup tout seul et modifier le projet (fichiers, AGENTS.md / CLAUDE.md)
+# sans qu'on le lui demande. On force donc un appel explicite à $setup.
+policy:
+  allow_implicit_invocation: false

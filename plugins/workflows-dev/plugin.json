@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "workflows-dev",
+  "description": "Préparation, spécification, développement et revue des demandes.",
+  "version": "0.1.0",
+  "author": {
+    "name": "aymericderbois"
+  }
+}

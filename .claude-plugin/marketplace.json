@@ -1,0 +1,17 @@
+{
+  "name": "aymeric-marketplace",
+  "owner": {
+    "name": "aymericderbois"
+  },
+  "plugins": [
+    {
+      "name": "conventions",
+      "source": "./plugins/conventions"
+    },
+    {
+      "name": "workflows-dev",
+      "source": "./plugins/workflows-dev"
+    }
+  ],
+  "description": "Conventions de rédaction et outils de suivi du développement."
+}
