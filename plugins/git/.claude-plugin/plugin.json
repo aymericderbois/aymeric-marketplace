@@ -1,6 +1,6 @@
 {
   "name": "git",
-  "description": "Consultation de l’état du dépôt et création de commits par intention.",
+  "description": "État du dépôt, commits par intention et création de worktrees.",
   "version": "0.1.0",
   "author": {
     "name": "aymericderbois"
