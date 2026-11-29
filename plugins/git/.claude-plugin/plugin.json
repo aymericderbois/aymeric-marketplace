@@ -1,0 +1,8 @@
+{
+  "name": "git",
+  "description": "Consultation de l’état du dépôt et création de commits par intention.",
+  "version": "0.1.0",
+  "author": {
+    "name": "aymericderbois"
+  }
+}

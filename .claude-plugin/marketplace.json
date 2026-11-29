@@ -11,7 +11,11 @@
     {
       "name": "workflows-dev",
       "source": "./plugins/workflows-dev"
+    },
+    {
+      "name": "git",
+      "source": "./plugins/git"
     }
   ],
-  "description": "Conventions de rédaction et outils de suivi du développement."
+  "description": "Conventions de rédaction, suivi du développement et outils Git."
 }
