@@ -2,7 +2,7 @@
   "enabledPlugins": {
     "workflows-dev@aymeric-marketplace": true,
     "git@aymeric-marketplace": true,
-    "conventions@aymeric-marketplace": true
+    "writing@aymeric-marketplace": true
   },
   "extraKnownMarketplaces": {
     "aymeric-marketplace": {

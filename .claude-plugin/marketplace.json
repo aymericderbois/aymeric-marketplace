@@ -5,8 +5,8 @@
   },
   "plugins": [
     {
-      "name": "conventions",
-      "source": "./plugins/conventions"
+      "name": "writing",
+      "source": "./plugins/writing"
     },
     {
       "name": "workflows-dev",
@@ -21,5 +21,5 @@
       "source": "./plugins/gitlab"
     }
   ],
-  "description": "Conventions de rédaction, suivi du développement, Git et GitLab."
+  "description": "Règles de rédaction, suivi du développement, Git et GitLab."
 }

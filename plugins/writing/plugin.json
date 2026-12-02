@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "conventions",
-  "description": "Conventions de rédaction des textes techniques et des commentaires de code.",
+  "name": "writing",
+  "description": "Règles de rédaction des textes techniques destinés à un humain.",
   "version": "0.1.0",
   "author": {
     "name": "aymericderbois"

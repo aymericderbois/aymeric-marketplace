@@ -1,0 +1,15 @@
+{
+  "description": "Rappelle à chaque message le style de rédaction par défaut du plugin writing.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Applique par défaut le style de writing:human aux textes que tu rédiges, y compris à tes réponses dans le terminal.'"
+          }
+        ]
+      }
+    ]
+  }
+}

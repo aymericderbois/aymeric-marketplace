@@ -6,8 +6,16 @@ Ce dépôt regroupe des plugins pour Claude Code et Codex.
 | --- | --- |
 | `git` | Consulter l’état du dépôt, préparer des commits par intention et créer un worktree. |
 | `gitlab` | Diagnostiquer les pipelines GitLab avec `ci-check`. |
-| `conventions` | Rédiger et relire des textes techniques et des commentaires de code. |
+| `writing` | Rédiger pour un collègue qui n’a pas suivi la conversation, y compris dans le terminal. |
 | `workflows-dev` | Préparer et spécifier les tickets, développer, relire et expliquer les changements. |
+
+Une fois le plugin `writing` activé, l’agent peut utiliser `writing:human` par défaut. Pour en faire une consigne
+explicite du projet, ajoute cette phrase dans `AGENTS.md` :
+
+> Applique le style de `writing:human` à tous les textes que tu rédiges, y compris à tes réponses dans le terminal.
+
+Dans Claude Code, la commande `/writing:human` seule réécrit la dernière réponse. Tu peux aussi lui passer un texte
+ou un chemin de fichier.
 
 ## Installer un plugin Claude Code pour un projet
 
@@ -27,7 +35,7 @@ Pour installer un autre plugin, choisis la commande correspondante.
 
 ```sh
 claude plugin install --scope project gitlab@aymeric-marketplace
-claude plugin install --scope project conventions@aymeric-marketplace
+claude plugin install --scope project writing@aymeric-marketplace
 claude plugin install --scope project workflows-dev@aymeric-marketplace
 ```
 

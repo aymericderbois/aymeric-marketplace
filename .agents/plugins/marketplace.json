@@ -2,10 +2,10 @@
   "name": "aymeric-marketplace",
   "plugins": [
     {
-      "name": "conventions",
+      "name": "writing",
       "source": {
         "source": "local",
-        "path": "./plugins/conventions"
+        "path": "./plugins/writing"
       },
       "policy": {
         "installation": "AVAILABLE",
