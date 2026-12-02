@@ -1,6 +1,6 @@
 {
   "enabledPlugins": {
-    "workflows-dev@aymeric-marketplace": true,
+    "ticket@aymeric-marketplace": true,
     "git@aymeric-marketplace": true,
     "writing@aymeric-marketplace": true
   },

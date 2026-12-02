@@ -9,8 +9,8 @@
       "source": "./plugins/writing"
     },
     {
-      "name": "workflows-dev",
-      "source": "./plugins/workflows-dev"
+      "name": "ticket",
+      "source": "./plugins/ticket"
     },
     {
       "name": "git",

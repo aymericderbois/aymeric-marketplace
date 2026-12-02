@@ -7,7 +7,7 @@ Ce dépôt regroupe des plugins pour Claude Code et Codex.
 | `git` | Consulter l’état du dépôt, préparer des commits par intention et créer un worktree. |
 | `gitlab` | Diagnostiquer les pipelines GitLab avec `ci-check`. |
 | `writing` | Rédiger pour un collègue qui n’a pas suivi la conversation, y compris dans le terminal. |
-| `workflows-dev` | Préparer et spécifier les tickets, développer, relire et expliquer les changements. |
+| `ticket` | Préparer et spécifier les tickets, développer, relire et expliquer les changements. |
 
 Une fois le plugin `writing` activé, l’agent peut utiliser `writing:human` par défaut. Pour en faire une consigne
 explicite du projet, ajoute cette phrase dans `AGENTS.md` :
@@ -36,7 +36,7 @@ Pour installer un autre plugin, choisis la commande correspondante.
 ```sh
 claude plugin install --scope project gitlab@aymeric-marketplace
 claude plugin install --scope project writing@aymeric-marketplace
-claude plugin install --scope project workflows-dev@aymeric-marketplace
+claude plugin install --scope project ticket@aymeric-marketplace
 ```
 
 ## Vérifier et partager la configuration
@@ -89,7 +89,7 @@ enabled = true
 ```
 
 Ouvre Codex dans le projet et marque-le comme fiable pour que Codex charge sa configuration. Pour activer un autre
-plugin, ajoute une section avec son nom, par exemple `[plugins."workflows-dev@aymeric-marketplace"]`.
+plugin, ajoute une section avec son nom, par exemple `[plugins."ticket@aymeric-marketplace"]`.
 
 [Documentation Codex sur l’activation par projet][codex-projet]
 

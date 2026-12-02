@@ -14,10 +14,10 @@
       "category": "Productivity"
     },
     {
-      "name": "workflows-dev",
+      "name": "ticket",
       "source": {
         "source": "local",
-        "path": "./plugins/workflows-dev"
+        "path": "./plugins/ticket"
       },
       "policy": {
         "installation": "AVAILABLE",
