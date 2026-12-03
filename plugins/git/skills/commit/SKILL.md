@@ -46,24 +46,37 @@ séparés, demande à l’utilisateur de sélectionner les passages du premier c
   Nomme le module entre parenthèses si cela précise le changement.
 - Choisis parmi `feat`, `fix`, `refactor`, `perf`, `test`, `docs`, `style`, `build`, `ci`, `chore` et `revert`. Rédige
   le sujet en français, à l’impératif, en minuscules et sans point final.
-- Ajoute un corps si le lecteur a besoin de connaître la raison d’un choix, une contrainte ou un compromis. Omets les
-  lignes d’attribution.
+- Par défaut, le message tient en une ligne. Ajoute un corps seulement s’il répond à une question du lecteur sur la
+  raison d’un choix, une contrainte ou un compromis, et si ni le diff, ni le ticket, ni la merge request ne répondent
+  déjà à cette question. N’écris pas de corps pour résumer les changements que le diff montre : par exemple,
+  « Ajoute ruff et configure les hooks pre-commit » sous le titre `chore(ruff): remplace black et isort par ruff`.
+- Omets les lignes d’attribution.
 
 ## Présenter le plan
 
-Pour chaque commit proposé, donne le message et les chemins concernés. Sépare les groupes par une ligne `-------`.
+Pour chaque commit proposé, donne le message, une ligne `Corps :` et les chemins concernés. La ligne `Corps :` indique
+`aucun`, ou la question du lecteur à laquelle le corps répond, puis la raison pour laquelle ni le diff, ni le ticket, ni
+la merge request ne répondent à cette question. Sépare les groupes par une ligne `-------`.
 
 ```text
 feat(export): ajoute le téléchargement des factures
+
+Corps : aucun
 
 - src/export.py
 - tests/test_export.py
 
 -------
 
-docs(api): précise la durée de validité des jetons
+fix(auth): limite les jetons de session à 24 h
 
-- docs/api.md
+Le fournisseur d’identité refuse les jetons plus anciens depuis sa
+version 3.2.
+
+Corps : pourquoi 24 h ? La contrainte vient du fournisseur, absente du
+diff et du ticket.
+
+- src/auth/tokens.py
 ```
 
 Si le plan demande une validation, place les fichiers non suivis ambigus sous « Questions avant de committer », avant le
