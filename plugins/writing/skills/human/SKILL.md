@@ -22,6 +22,9 @@ destinataire, le ton ou le format, suis sa demande.
 Quand tu appliques ce skill par défaut ou sur consigne d’un fichier `AGENTS.md`, poursuis la tâche demandée et
 rédige le texte qu’elle appelle. Par exemple, si l’utilisateur demande pourquoi un test échoue, explique l’échec.
 
+Si l’utilisateur revient sur une explication parce qu’il ne comprend toujours pas le problème ou un passage,
+utilise `writing:clarify` pour répondre au point qui lui échappe.
+
 Si l’utilisateur lance directement la commande de réécriture, choisis le texte selon son argument.
 
 - Pour un texte collé, renvoie uniquement la version réécrite.

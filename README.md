@@ -17,6 +17,9 @@ explicite du projet, ajoute cette phrase dans `AGENTS.md` :
 Dans Claude Code, la commande `/writing:human` seule réécrit la dernière réponse. Tu peux aussi lui passer un texte
 ou un chemin de fichier.
 
+Si une explication reste obscure, lance `/writing:clarify` seule ou avec le passage qui te pose problème.
+L’agent reprend ta question et explique ce que le détail technique change dans ton cas.
+
 ## Installer un plugin Claude Code pour un projet
 
 Depuis la racine du **projet qui utilisera le plugin**, ajoute la marketplace une fois avec la CLI Claude Code.
