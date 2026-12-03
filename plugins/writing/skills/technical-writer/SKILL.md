@@ -42,7 +42,8 @@ Ces cinq erreurs reviennent le plus souvent dans les corrections des lecteurs. V
   risque de découvrir, même s’ils sont familiers aux personnes qui ont suivi la discussion.
 - Place un prérequis ou une condition d’arrêt avant l’action concernée. Rapproche une observation de la décision
   qu’elle permet de prendre. Si le lecteur doit vérifier le résultat d’une étape, précise ce qu’il doit observer.
-- Garde un exemple quand il éclaire un choix ou rend une conséquence concrète.
+- Ajoute un exemple quand une règle ou une consigne reste abstraite. Garde ceux qui éclairent un choix ou rendent une
+  conséquence concrète.
 - Nomme l’acteur et choisis un verbe précis. Garde une idée principale par phrase et un sujet par paragraphe.
   Emploie le même terme pour le même concept. Reprends les libellés exacts de l’interface et écris les noms de
   fichiers, commandes, options et identifiants en code.
@@ -64,6 +65,13 @@ moment ces effets se produisent.
   précise les préconditions, la valeur renvoyée, les effets de bord ou les erreurs. Suis le format du projet.
 - Lors d’une révision, retire les commentaires qui répètent une instruction évidente. Si simplifier le code
   dépasse le périmètre demandé, propose cette modification séparément.
+- Quand un commentaire cite un code ou un identifiant (règle de lint, option, constante), dis ce qu’il désigne avant
+  d’expliquer le choix.
+  - Avant : « `dependencies` et `operations` sont des listes déclarées comme attributs de classe. »
+  - Après : « `RUF012` exige une annotation `ClassVar` sur un attribut de classe modifiable. Django déclare
+    `dependencies` et `operations` comme des listes, sans annotation. »
+- Avant de livrer, relis chaque commentaire ajouté ou modifié avec la section « Relire du point de vue du lecteur ».
+  Dans ton compte rendu, indique les commentaires relus et ce que la relecture a changé, ou qu’elle n’a rien changé.
 
 ## Limites
 
@@ -87,7 +95,12 @@ Lis celui qui correspond au texte en cours :
 
 ## Relire du point de vue du lecteur
 
+Relis chaque phrase avec ces questions, pas seulement le texte dans son ensemble.
+
 - Le lecteur trouve-t-il la réponse dès le début ? Supprime les phrases qui annoncent ce que la suivante dit déjà.
+- Si tu présentes un obstacle, quels faits le rendent pertinent pour le lecteur ? Si ta formulation suppose un
+  événement que tu as toi-même imaginé, mentionne-le uniquement si la réponse à sa question en dépend.
+  Dans ce cas, présente cet événement comme une hypothèse.
 - Chaque terme, sigle et objet est-il connu du lecteur ou nommé précisément ?
 - Le sujet de chaque verbe est-il ce qui fait réellement l’action ?
 - Que permet de décider ou de faire chaque étape ? Si deux commandes semblent fournir la même information,
