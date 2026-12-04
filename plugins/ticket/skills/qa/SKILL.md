@@ -19,6 +19,12 @@ Regrouper les cas dans une section par demande du ticket : `D1`, `D2`, etc., ave
 Sans lien clair avec une demande numérotée, utiliser un titre qui décrit le travail à vérifier,
 sans inventer de numéro.
 
+Dans chaque section de `qa.md`, garder uniquement ce qui aide à vérifier le comportement attendu
+de la demande concernée. Décrire les prérequis et les étapes pour que chacun puisse refaire
+la vérification sur un autre poste ou en recette, même après le commit des changements. Ne pas
+y noter l'état du travail en cours, comme les modifications locales, les stashes, les commits
+ou les branches : ces informations ne servent plus une fois le travail livré.
+
 Si `qa.md` existe, compléter ou mettre à jour la section de la demande concernée ; créer sa section
 si elle manque. Conserver les autres sections et les résultats encore valables. Décocher les cas
 que le changement remet en cause et les marquer « à vérifier », en gardant leur ancien résultat.
