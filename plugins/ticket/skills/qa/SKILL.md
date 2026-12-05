@@ -6,56 +6,52 @@ argument-hint: "[tâche réalisée et QA souhaitée]"
 
 # Préparer la QA
 
-Préparer les cas et les supports de vérification pour le travail décrit par l'utilisateur.
-Lire le changement, le ticket, le plan et la QA existante s'ils sont disponibles. Demander
-seulement ce qui manque pour savoir quel résultat vérifier.
+Prépare les cas et les supports qui permettent de vérifier le travail décrit par
+l'utilisateur. Lis le changement, le ticket, le plan et la QA existante s'ils sont
+disponibles. Ne demande que ce qui manque pour savoir quel résultat vérifier.
 
-Lire le fichier de suivi des tickets que désigne la section « Documentation pour les
-agents » de `AGENTS.md` ou `CLAUDE.md`. Écrire la QA à l'emplacement qu'il donne pour la
-QA, par exemple un champ du ticket, en suivant ses consignes d'écriture. Sans précision,
-utiliser `.task/<KEY>/qa.md`, commun aux demandes du ticket, où `<KEY>` est son numéro ou
-son nom validé. Réutiliser l'emplacement déjà choisi.
+## Où écrire la QA
 
-## Préparer ce qui aide à vérifier
+Suis l'emplacement que donne le fichier de suivi des tickets pour la QA, par exemple un
+champ du ticket, et ses consignes d'écriture. La section « Documentation pour les
+agents » de `AGENTS.md` ou `CLAUDE.md` désigne ce fichier.
 
-Regrouper les cas dans une section par demande du ticket : `D1`, `D2`, etc., avec son
-titre. Sans lien clair avec une demande numérotée, utiliser un titre qui décrit le travail
-à vérifier, sans inventer de numéro.
+Sinon, utilise `.task/<KEY>/qa.md`, commun aux demandes du ticket, où `<KEY>` est son
+numéro ou son nom validé. Réutilise l'emplacement déjà choisi.
 
-Dans chaque section de la QA, garder uniquement ce qui aide à vérifier le comportement
-attendu de la demande concernée. Décrire les prérequis et les étapes pour que chacun
-puisse refaire la vérification sur un autre poste ou en recette, même après le commit des
-changements. Ne pas y noter l'état du travail en cours, comme les modifications locales,
-les stashes, les commits ou les branches : ces informations ne servent plus une fois le
-travail livré.
+## Préparer les cas
 
-Si la QA existe, compléter ou mettre à jour la section de la demande concernée ; créer sa
-section si elle manque. Conserver les autres sections et les résultats encore valables.
-Décocher les cas que le changement remet en cause et les marquer « à vérifier », en
-gardant leur ancien résultat.
+Fais une section par demande du ticket : `D1`, `D2`, etc., avec son titre. Sans lien
+clair avec une demande numérotée, prends un titre qui décrit le travail, sans inventer de
+numéro. Décris chaque cas utile au format donné en fin de fichier.
 
-Pour chaque cas utile, préciser :
+Dans chaque section, garde uniquement ce qui aide à vérifier le comportement attendu de
+la demande. Décris les prérequis et les étapes pour que chacun puisse refaire la
+vérification sur un autre poste ou en recette, même après le commit des changements. N'y
+note pas l'état du travail en cours, comme les modifications locales, les stashes, les
+commits ou les branches : ces informations ne servent plus une fois le travail livré.
 
-- la préparation : environnement, droits, données et fichiers nécessaires ;
-- les actions à suivre, avec les mots de l'interface ;
-- le résultat attendu ;
-- une case de vérification et le résultat observé, initialement « à vérifier ».
+Si la QA existe, complète ou crée seulement la section de la demande concernée. Garde les
+autres sections et les résultats encore valables. Décoche les cas que le changement
+remet en cause et marque-les « à vérifier », en gardant l'ancien résultat.
 
-Créer les supports utiles au cas : tests, parcours expliqués, PDF, fichiers à importer, ou
-scripts pour peupler la base. Les ranger dans le dépôt ou en pièces jointes du ticket,
-selon ce que dit le fichier de suivi. Par défaut, les ranger dans le dossier de `qa.md`,
-sous `assets/`, `tests/` ou `scripts/` si besoin. Donner les liens et les commandes pour
-les utiliser. Le format dépend du travail à vérifier ; ne pas produire un support qui
-n'aide à vérifier aucun cas.
+## Créer les supports
+
+Crée seulement les supports qui aident à vérifier un cas : tests, parcours expliqués,
+PDF, fichiers à importer ou scripts pour peupler la base de données. Range-les dans le
+dépôt ou en pièces jointes du ticket, selon le fichier de suivi. Par défaut, range-les
+dans le dossier de `qa.md`, sous `assets/`, `tests/` ou `scripts/`. Donne les liens et
+les commandes pour les utiliser.
 
 ## Vérifier si demandé
 
-Une demande de préparation produit les supports. Si l'utilisateur demande aussi de passer
-la QA, exécuter les cas accessibles et noter les résultats. Exécuter les scripts de
-peuplement seulement sur une base de développement ou de test clairement désignée.
+Une demande de préparation produit les supports, sans passer la QA. Si l'utilisateur
+demande aussi de passer la QA, exécute les cas accessibles et note les résultats.
+N'exécute un script de peuplement que sur une base de données de développement ou de test
+clairement désignée.
 
-Cocher seulement les cas vérifiés avec succès. Garder les échecs et les cas non exécutés
-visibles. Terminer avec les liens vers la QA et ses supports, puis les résultats s'il y en
+Coche seulement les cas vérifiés avec succès. Garde visibles les échecs et les cas non
+exécutés. Termine par les liens vers la QA et ses supports, puis les résultats s'il y en
 a.
 
 ## Format de la QA

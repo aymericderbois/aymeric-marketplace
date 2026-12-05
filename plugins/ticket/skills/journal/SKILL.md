@@ -27,11 +27,9 @@ Lis la branche avec `git branch --show-current` et prends l'argument donné à l
 skill. Obtiens l'horodatage avec `date '+%F %H:%M'` au moment d'écrire une décision.
 
 Lis aussi le fichier de suivi des tickets que désigne la section « Documentation pour les
-agents » de `AGENTS.md` ou `CLAUDE.md`. S'il décrit où et comment tenir le journal d'une
-demande, par exemple avec des commentaires dans le ticket, suis cette description : pour
-ce qu'elle précise, elle remplace l'emplacement, le gabarit et le format des entrées
-décrits ci-dessous. Pour le reste, et quand ce fichier ne dit rien du journal, applique
-les règles de ce skill.
+agents » de `AGENTS.md` ou `CLAUDE.md`. S'il décrit où et comment tenir le journal, par
+exemple en commentaires du ticket, suis-le pour ce qu'il précise : emplacement, gabarit,
+format des entrées. Pour tout le reste, applique les règles ci-dessous.
 
 ## Le fichier par défaut
 

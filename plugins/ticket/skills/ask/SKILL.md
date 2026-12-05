@@ -41,45 +41,52 @@ et le paramètre que tu proposes correspondent à ce fichier.
 
 ## 1. Lire l'état du projet
 
-Avant de parcourir les tickets, classe le paramètre selon la section 2. Pour reconnaître
-un ticket existant, seuls le fichier de suivi des tickets et la liste des tickets du
-projet sont nécessaires : les dossiers de `.task/` par défaut, ou les tickets du système
-que décrit ce fichier. Pour une question sur un skill, lis le `SKILL.md` concerné et
-réponds sans ouvrir les tickets, les journaux ou les diffs. Si le suivi des tickets n'est
-pas configuré, ajoute la recommandation `setup` prévue ci-dessous.
+Classe d'abord le paramètre selon la section 2. Pour une question sur un skill, lis le
+`SKILL.md` concerné et réponds sans ouvrir les tickets, les journaux ni les diffs.
 
-1. Lis la section « Documentation pour les agents » de `AGENTS.md` ou de `CLAUDE.md`, à la
-   racine du dépôt, puis le fichier de suivi des tickets qu'elle désigne. Si cette section
-   manque mais qu'une autre section de ces fichiers désigne le fichier de suivi des
-   tickets, utilise ce fichier et signale l'écart à la fin de ta réponse. Si aucune
-   section ne le désigne, l'emplacement des tickets est inconnu. Saute alors les étapes 2
-   à 4 et réponds seulement par les sections suivantes, chacune avec sa commande exacte et
-   sa session.
-   - Sous « Action recommandée », donne `setup` et sa raison.
-   - Pour une clé de ticket, comme `PROJ-123`, ajoute « Ensuite » avec `import <clé>`.
-     Pour une demande en texte, donne `brainstorm <texte>`. Une question sur un skill
-     reçoit sa réponse avant « Action recommandée », sans section « Ensuite ».
-2. Lis les tickets aux emplacements donnés par le fichier de suivi. Si un ticket est
-   désigné, lis seulement ce ticket. Sans paramètre ou pour une demande en texte, lis tous
-   les tickets du projet. Pour chaque demande, relève :
-   - si sa spécification existe ;
-   - le plan technique, les tâches par statut et dépendance, les vérifications en attente
-     et le résultat de revue. À défaut de plan, relève ces informations dans les anciennes
-     fiches de tâche.
+### Trouver le fichier de suivi
 
-   Lis les tâches là où le fichier de suivi les place, par exemple des sous-tickets. Les
-   noms `**Statut**`, `**Bloqué par**`, `ready-for-agent`, `in-progress` et `done` sont
-   les noms par défaut. Si le fichier de suivi des tickets en définit d'autres, comme des
-   statuts Jira ou des liens de dépendance, lis ceux du projet.
-3. Lis le journal de chaque ticket là où le fichier de suivi le place, par défaut
-   `.task/<ticket>.journal.md`, et relève les cases non cochées de sa section « Reste à
-   faire ». Si ce fichier range le travail restant ailleurs, par exemple dans des tâches,
-   l'étape 2 l'a déjà relevé. Pour les journaux par défaut, rattache un journal au ticket
-   dont la clé est le nom du journal ou figure dans ce nom. Par exemple, le journal
-   `feat-export-csv.journal.md` est celui du ticket `export-csv`.
-4. Lance `git status --short` et `git branch --show-current`. Le ticket de la branche
-   courante est celui dont la clé figure dans le nom de la branche ; il peut ne pas
-   exister.
+Lis la section « Documentation pour les agents » de `AGENTS.md` ou de `CLAUDE.md`, à la
+racine du dépôt, puis le fichier de suivi des tickets qu'elle désigne. Si une autre
+section désigne ce fichier, utilise-le et signale l'écart à la fin de ta réponse.
+
+Si aucune section ne le désigne, ne lis pas les tickets et réponds seulement, chaque
+commande avec sa session :
+
+- « Action recommandée » : `setup` et sa raison ;
+- « Ensuite » : `import <clé>` pour une clé de ticket comme `PROJ-123`, ou
+  `brainstorm <texte>` pour une demande en texte ;
+- pour une question sur un skill : la réponse, avant « Action recommandée » et sans
+  « Ensuite ».
+
+### Lire les tickets
+
+Lis les tickets là où le fichier de suivi les place : tous les tickets, ou seulement
+celui que désigne le paramètre. Pour chaque demande, relève :
+
+- si sa spécification existe ;
+- son plan technique et ses tâches, par statut et dépendance ;
+- les vérifications en attente et le résultat de revue.
+
+Sans plan, cherche ces informations dans les anciennes fiches de tâche. Les noms
+`**Statut**`, `**Bloqué par**`, `ready-for-agent`, `in-progress` et `done` sont ceux par
+défaut. Si le fichier de suivi en définit d'autres, comme des statuts Jira, lis ceux du
+projet.
+
+### Lire les journaux
+
+Lis le journal de chaque ticket là où le fichier de suivi le place, par défaut
+`.task/<ticket>.journal.md`, et relève les cases non cochées de « Reste à faire ». Si le
+travail restant est rangé ailleurs, par exemple dans des tâches, tu l'as déjà relevé avec
+les tickets.
+
+Un journal par défaut appartient au ticket dont la clé figure dans son nom :
+`feat-export-csv.journal.md` est celui de `export-csv`.
+
+### Lire l'état Git
+
+Lance `git status --short` et `git branch --show-current`. Le ticket de la branche
+courante est celui dont la clé figure dans le nom de la branche ; il peut ne pas exister.
 
 ## 2. Avec un paramètre
 
